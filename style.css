@@ -17,22 +17,11 @@ nav a{text-decoration:none;font-weight:600;padding:.4rem 0}
 nav a:hover{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
 
 .home header{color:var(--bark)}
-.hero{background:var(--sun);color:var(--bark);overflow:hidden}
-.hero .w{display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;min-height:min(100svh,760px);padding:6rem 0 3rem}
-.hero h1{font-size:clamp(3.4rem,7.3vw,6.4rem);letter-spacing:-.03em;line-height:.95}
-.hero p{font-size:clamp(1.15rem,1.8vw,1.45rem);line-height:1.45;max-width:30ch;margin-top:1.3rem}
-.fan{margin-left:1.5rem}
-.btn{display:inline-block;margin-top:1.8rem;background:var(--bark);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:.9rem 1.5rem}
-.btn:hover{background:#4a2509}
-.hero :focus-visible,.home header :focus-visible{outline-color:var(--bark)}
-.fan{position:relative;aspect-ratio:1/.98}
-.fan img{position:absolute;left:32.5%;top:9%;width:36%;border-radius:18px;box-shadow:0 14px 30px -10px rgba(70,35,0,.6);transform-origin:50% 130%}
-.fan img:nth-child(1){transform:translateX(-34%) rotate(-18deg)}.fan img:nth-child(2){transform:translateX(-18%) rotate(-9deg)}.fan img:nth-child(4){transform:translateX(18%) rotate(9deg)}.fan img:nth-child(5){transform:translateX(34%) rotate(18deg)}
-.fan img:nth-child(3){z-index:3}.fan img:nth-child(2),.fan img:nth-child(4){z-index:2}
+.home header :focus-visible{outline-color:var(--bark)}
 
 section{padding:clamp(4rem,9vw,7.5rem) 0}
 .head{display:grid;grid-template-columns:1.1fr 1fr;gap:1.5rem 4rem;align-items:end;margin-bottom:2.5rem}
-.head h2{font-size:clamp(2.5rem,6.4vw,5.25rem);letter-spacing:-.02em}
+.head h1{font-size:clamp(2.5rem,6.4vw,5.25rem);letter-spacing:-.02em}
 .state{font-weight:600;margin-top:.9rem}
 .head .txt{max-width:56ch}
 figure{margin:0}
@@ -53,11 +42,12 @@ figcaption{margin-top:.65rem;font-size:.95rem;color:var(--soft)}
 .film button{position:absolute;right:.9rem;bottom:.9rem;font:600 .95rem Onest,system-ui,sans-serif;color:#fff;background:rgba(8,12,14,.8);border:0;border-radius:8px;padding:.6rem .95rem;cursor:pointer}
 .film button:hover{background:#000}
 
+.home .day{padding-top:8.5rem}
 .day{background:var(--sun);color:var(--bark)}
 .day :focus-visible{outline-color:var(--bark)}
 .phone{border-radius:16px;box-shadow:0 8px 18px -8px rgba(90,45,0,.55)}
 .game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);gap:1.5rem 3rem;align-items:center;margin-top:3.5rem}
-.game h3{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:.5rem}
+.game h2{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:.5rem}
 .kind{font-weight:700;margin-bottom:.6rem}
 .strip{display:flex;gap:1rem;margin:0 calc(50% - 50vw) 0 0;padding:.4rem 1.25rem 1.4rem .4rem;list-style:none;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:var(--bark) transparent;scrollbar-width:thin}
 .day .strip{margin-right:min(0px,calc((min(1240px,100vw - 2.5rem) - 100vw)/2))}
@@ -91,8 +81,6 @@ footer{padding:1.5rem 0 2rem;color:var(--soft);font-size:.95rem}
 nav{gap:.25rem 1rem}nav a{font-size:.95rem}
 .talk.page{padding-top:11rem}
 .ctl button{padding:.6rem .7rem}.ctl{flex-wrap:nowrap;gap:.4rem}.ctl span{min-width:3em}
-.fan{margin:0 1rem}
-.hero .w{grid-template-columns:1fr;min-height:0;padding:8rem 0 1rem}
 .grid3{grid-template-columns:1fr 1fr;gap:1.2rem .8rem}
 .facts{gap:1.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.open img{transition:none}}
